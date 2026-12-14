@@ -1,0 +1,16 @@
+{
+  "project": "Smart Waste Management – Ramallah",
+  "data_policy": "Processed snapshot included; demo fixtures synthetic and not used for reported real results; raw PBF excluded; reuse conditions for GeoMOLG not verified.",
+  "sources": {
+    "osm_geofabrik": "https://download.geofabrik.de/asia/israel-and-palestine.html",
+    "osm_attribution": "https://www.openstreetmap.org/copyright",
+    "boundary": "https://geosmarthosting.undp.org/arcgis/rest/services/Hosted/Administative_boundaries/FeatureServer/0",
+    "landuse": "https://service.ramallah-gis.ps/arcgis/rest/services/GEOMOLG/LANDUSE/MapServer/0",
+    "dump_sites": "https://service.ramallah-gis.ps/arcgis/rest/services/Basemap/DumpSite/MapServer/0",
+    "pcbs": "https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701",
+    "seacap": "https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52",
+    "regulation": "https://mjr.ogb.gov.ps/Decrees/Details/29280",
+    "pcbs_census": "https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49",
+    "resilience_strategy": "https://www.ramallah.ps/public/files/archive/file/ir/Ramallah%20Resilience%20Strategy%202050.pdf#page=29"
+  }
+}

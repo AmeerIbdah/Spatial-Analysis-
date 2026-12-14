@@ -1,0 +1,7 @@
+{
+  "source": "Ramallah Municipality public ArcGIS REST",
+  "downloaded_at": "2026-12-10T16:31:22Z",
+  "note": "Buildings filtered to CITY=1 (Ramallah) and BUILDINSTATUS=2 (existing).",
+  "buildings_error": "{'code': 400, 'message': 'Failed to execute query.', 'details': []}",
+  "dump_sites_count": 1
+}

@@ -1,0 +1,10 @@
+﻿check,PostGIS_reference,QGIS_observed,unit,status,evidence
+Study area,18.14,18.14,km²,PASS,Prior QGIS field calculator; user-confirmed result
+Buildings,3992,3992,features,PASS,01_qgis_buffer.png
+Buildings intersecting 200 m buffer,116,116,features,PASS,01_qgis_buffer.png
+Clipped buffer area,122776.81,122776.81,m²,PASS,02_qgis_intersection_density.png
+Occupied 250 m cells,221,221,cells,PASS,02_qgis_intersection_density.png
+Maximum per cell,126,126,buildings,PASS,02_qgis_intersection_density.png
+Land-use features,2090,2090,features,PASS,03_qgis_landuse.png
+Land-use geometric coverage,97.93,97.93,%,PASS,03_qgis_landuse.png
+Candidate boundary and eligible-road proximity,10/10,10/10,sites,PASS,04_qgis_candidates.png; distance ≤30.02 m tolerance; not full field validation

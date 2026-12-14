@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "point_id": "D-W1",
+        "amenity": "waste_disposal",
+        "label": "Demo waste point 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2004,
+          31.9002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "point_id": "D-W2",
+        "amenity": "waste_basket",
+        "label": "Demo waste point 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.204,
+          31.9012
+        ]
+      }
+    }
+  ]
+}

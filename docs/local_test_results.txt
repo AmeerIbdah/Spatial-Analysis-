@@ -1,0 +1,34 @@
+test_boundary (test_core_logic.CoverageTests.test_boundary) ... ok
+test_inside (test_core_logic.CoverageTests.test_inside) ... ok
+test_negative (test_core_logic.CoverageTests.test_negative) ... ok
+test_outside (test_core_logic.CoverageTests.test_outside) ... ok
+test_zero (test_core_logic.CoverageTests.test_zero) ... ok
+/opt/pyvenv/lib/python3.13/site-packages/pyproj/transformer.py:816: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  return self._transformer._transform_point(
+test_area (test_snapshot.Snapshot.test_area) ... ok
+test_buffer (test_snapshot.Snapshot.test_buffer) ... ok
+test_counts (test_snapshot.Snapshot.test_counts) ... ok
+test_grid (test_snapshot.Snapshot.test_grid) ... ok
+test_landuse (test_snapshot.Snapshot.test_landuse) ... ok
+test_population (test_snapshot.Snapshot.test_population) ... ok
+test_rag (test_snapshot.Snapshot.test_rag) ... ok
+test_routing (test_snapshot.Snapshot.test_routing) ... ok
+test_valid (test_snapshot.Snapshot.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.170s
+
+OK
+
+--- Extension unit tests ---
+test_directed_graph (__main__.Extensions.test_directed_graph) ... ok
+test_integrated (__main__.Extensions.test_integrated) ... ok
+test_intents (__main__.Extensions.test_intents) ... ok
+test_legal_passage (__main__.Extensions.test_legal_passage) ... ok
+test_pcbs_snapshot (__main__.Extensions.test_pcbs_snapshot) ... ok
+test_real_road_graph (__main__.Extensions.test_real_road_graph) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.325s
+
+OK

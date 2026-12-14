@@ -1,0 +1,69 @@
+﻿id,question,expected_tool,expected_result,actual_tool,assistant_mode,transport,http_status,status,actual_result,answer,sources,seconds
+1,مساحة منطقة الدراسة,select_study_area,18.14 km2,select_study_area,llm_tool_selection,MCP stdio,200,PASS,18.14,"مساحة الدراسة: 18.14 كم².
+المصدر: UNDP locality boundary
+حدود UNDP وليست حدوداً بلدية قانونية مؤكدة.",UNDP locality boundary,4.88
+2,حلل قرب نقاط النفايات ضمن 200 متر,analyze_waste_coverage,116 / 3992,analyze_waste_coverage,llm_tool_selection,MCP stdio,200,PASS,"{""radius_m"": 200.0, ""covered"": 116, ""total"": 3992}","ضمن 200 متر: 116 من 3992 مبنى؛ خارج النطاق 3876. النسبة 2.91%.
+المصدر: OSM / Geofabrik
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",OSM / Geofabrik,4.44
+3,وماذا عن 300 متر؟,analyze_waste_coverage,300 m; count >= 116,analyze_waste_coverage,llm_tool_selection,MCP stdio,200,PASS,"{""radius_m"": 300.0, ""covered"": 228, ""total"": 3992}","ضمن 300 متر: 228 من 3992 مبنى؛ خارج النطاق 3764. النسبة 5.71%.
+المصدر: OSM / Geofabrik
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",OSM / Geofabrik,5.5
+4,حلل التغطية ضمن 100 متر,analyze_waste_coverage,100 m; count <= 116,analyze_waste_coverage,llm_tool_selection,MCP stdio,200,PASS,"{""radius_m"": 100.0, ""covered"": 45, ""total"": 3992}","ضمن 100 متر: 45 من 3992 مبنى؛ خارج النطاق 3947. النسبة 1.13%.
+المصدر: OSM / Geofabrik
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",OSM / Geofabrik,4.52
+5,ضمن 500 متر,analyze_waste_coverage,500 m; count >= 116,analyze_waste_coverage,llm_tool_selection,MCP stdio,200,PASS,"{""radius_m"": 500.0, ""covered"": 577, ""total"": 3992}","ضمن 500 متر: 577 من 3992 مبنى؛ خارج النطاق 3415. النسبة 14.45%.
+المصدر: OSM / Geofabrik
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",OSM / Geofabrik,4.39
+6,اقترح مواقع حاويات ضمن 200 متر,analyze_candidate_sites,10 candidates; road <= 30 m,analyze_candidate_sites,llm_tool_selection,MCP stdio,200,PASS,"{""radius_m"": 200.0, ""candidates"": 10, ""max_road_m"": 12.93}","تم ترشيح 10 موقعاً أولياً للدراسة. راجع الجدول والخريطة.
+المصدر: OSM + GeoMOLG
+ترشيح أولي: 70% عدد المباني القريبة و30% القرب من طريق مركبات؛ 30 م حد افتراضي و2 م ابتعاد عن مبانٍ مرسومة. ليست مواقع تركيب معتمدة ولا تقدير فجوة الخدمة. يلزم فحص الملكية والسلامة والوصول الفعلي والبلدية.",OSM + GeoMOLG,3.48
+7,اقترح مواقع ضمن 100 متر,analyze_candidate_sites,100 m; candidates respect constraints,analyze_candidate_sites,llm_tool_selection,MCP stdio,200,PASS,"{""radius_m"": 100.0, ""candidates"": 10, ""max_road_m"": 12.93}","تم ترشيح 10 موقعاً أولياً للدراسة. راجع الجدول والخريطة.
+المصدر: OSM + GeoMOLG
+ترشيح أولي: 70% عدد المباني القريبة و30% القرب من طريق مركبات؛ 30 م حد افتراضي و2 م ابتعاد عن مبانٍ مرسومة. ليست مواقع تركيب معتمدة ولا تقدير فجوة الخدمة. يلزم فحص الملكية والسلامة والوصول الفعلي والبلدية.",OSM + GeoMOLG,3.19
+8,ما كثافة المباني؟,get_layer,221 cells,get_layer,llm_tool_selection,MCP stdio,200,PASS,221,"عدد عناصر الطبقة: 221.
+المصدر: Derived 250 m building grid",Derived 250 m building grid,2.12
+9,أظهر الطبقات,get_data_status,7 layers with counts,get_data_status,llm_tool_selection,MCP stdio,200,PASS,"{""buildings"": 3992, ""roads"": 1154, ""waste_points"": 1, ""dump_sites"": 1, ""ramallah_boundary"": 1, ""landuse"": 2090, ""building_density"": 221}","الطبقات المتاحة: buildings: 3992، roads: 1154، waste_points: 1، dump_sites: 1، ramallah_boundary: 1، landuse: 2090، building_density: 221
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",,2.14
+10,مساحات استعمالات الأراضي,landuse_summary,97.93%,landuse_summary,llm_tool_selection,MCP stdio,200,PASS,97.93,"نسبة تغطية طبقة المخطط: 97.93%. المساحة غير المغطاة 374646.32 م². راجع الجدول.
+المصدر: GeoMOLG via Ramallah GIS
+التصنيفات تخطيطية وليست استعمالاً فعلياً؛ قد تتداخل الفئات. إصدار المخطط وشروط إعادة الاستخدام غير متحقق منها.",GeoMOLG via Ramallah GIS,12.77
+11,شو استعمال الأرض في النقطة المحددة؟,landuse_at,nonempty designations,landuse_at,llm_tool_selection,MCP stdio,200,PASS,"[{""designation"": ""تجاري طولي"", ""planning_group"": ""commercial""}]","التصنيفات: تجاري طولي
+المصدر: GeoMOLG via Ramallah GIS
+لا توجد نتيجة خارج التغطية؛ وجود تصنيف ليس تصريحاً قانونياً بالتركيب.",GeoMOLG via Ramallah GIS,2.27
+12,شو استعمال الأرض في النقطة المحددة؟,help,request a point,help,local_rules,,200,PASS,"""حدد نقطة على الخريطة أولاً.""",حدد نقطة على الخريطة أولاً.,,0.02
+13,أقرب طريق,nearest_road,nonnegative distance,nearest_road,llm_tool_selection,MCP stdio,200,PASS,"[{""distance_m"": 3.08, ""highway"": ""residential""}]","المسافة إلى أقرب طريق: 3.08 متر.
+المصدر: OSM/Geofabrik
+مسافة مستقيمة إلى أقرب عنصر طريق مسجل؛ لا تعني إمكانية سير الشاحنة.",OSM/Geofabrik,2.31
+14,أقرب طريق,help,request a point,help,local_rules,,200,PASS,"""حدد نقطة على الخريطة أولاً.""",حدد نقطة على الخريطة أولاً.,,0.02
+15,كم سكان رام الله 2026؟,pcbs_indicator,46528,pcbs_indicator,llm_tool_selection,MCP stdio,200,PASS,"[{""locality_code"": ""301810"", ""locality_name"": ""Ramallah"", ""year"": 2026, ""population"": 46528, ""unit"": ""persons"", ""data_type"": ""projection"", ""source_title"": ""PCBS Population Projections 2017-2026"", ""source_url"": ""https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701"", ""publication_date"": ""2021-05-30"", ""boundary_code"": ""12301810"", ""geometry_status"": ""geometry equivalence unverified""}]","إسقاط سكان تجمع رام الله لسنة 2026: 46,528 نسمة. المصدر: https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701
+إسقاط سكاني منشور 2021؛ لا يمثل تعداداً فعلياً ولا يوزع على الأحياء. تطابق هندسة الحدود غير متحقق.",https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2.28
+16,كم سكان رام الله 2017؟,pcbs_indicator,38660,pcbs_indicator,llm_tool_selection,MCP stdio,200,PASS,"[{""locality_code"": ""301810"", ""locality_name"": ""Ramallah"", ""year"": 2017, ""population"": 38660, ""unit"": ""persons"", ""data_type"": ""projection"", ""source_title"": ""PCBS Population Projections 2017-2026"", ""source_url"": ""https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701"", ""publication_date"": ""2021-05-30"", ""boundary_code"": ""12301810"", ""geometry_status"": ""geometry equivalence unverified""}]","إسقاط سكان تجمع رام الله لسنة 2017: 38,660 نسمة. المصدر: https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701
+إسقاط سكاني منشور 2021؛ لا يمثل تعداداً فعلياً ولا يوزع على الأحياء. تطابق هندسة الحدود غير متحقق.",https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2.33
+17,وماذا عن 2020؟,pcbs_indicator,41246,pcbs_indicator,llm_tool_selection,MCP stdio,200,PASS,"[{""locality_code"": ""301810"", ""locality_name"": ""Ramallah"", ""year"": 2020, ""population"": 41246, ""unit"": ""persons"", ""data_type"": ""projection"", ""source_title"": ""PCBS Population Projections 2017-2026"", ""source_url"": ""https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701"", ""publication_date"": ""2021-05-30"", ""boundary_code"": ""12301810"", ""geometry_status"": ""geometry equivalence unverified""}]","إسقاط سكان تجمع رام الله لسنة 2020: 41,246 نسمة. المصدر: https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701
+إسقاط سكاني منشور 2021؛ لا يمثل تعداداً فعلياً ولا يوزع على الأحياء. تطابق هندسة الحدود غير متحقق.",https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701,2.41
+18,كم سكان رام الله 2030؟,pcbs_indicator,no data,pcbs_indicator,llm_tool_selection,MCP stdio,200,PASS,[],"لا يوجد مؤشر مطابق.
+إسقاط سكاني منشور 2021؛ لا يمثل تعداداً فعلياً ولا يوزع على الأحياء. تطابق هندسة الحدود غير متحقق.",,3.83
+19,كم سكان نابلس؟,help,out-of-scope refusal,help,local_rules,,200,PASS,"""هذا النموذج يقتصر على تجمع رام الله.""",هذا النموذج يقتصر على تجمع رام الله.,,0.02
+20,كم سكان رام الله 2026؟,pcbs_indicator,no custom-area population,pcbs_indicator,llm_tool_selection,MCP stdio,200,PASS,[],"لا يوجد مؤشر مطابق.
+الإسقاط متاح لتجمع رام الله فقط، وليس للمضلع المختار أو الأحياء.",,1.92
+21,ما توصيات خطة البلدية بشأن مسارات الجمع؟,search_waste_documents,SEACAP p52,search_waste_documents,llm_tool_selection,MCP stdio,200,PASS,"[{""source"": ""Municipality of Ramallah — SEACAP"", ""page"": 52, ""article"": null, ""url"": ""https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52""}, {""source"": ""قرار مجلس الوزراء رقم (3) لسنة 2019 بنظام إدارة النفايات الصلبة"", ""page"": null, ""article"": ""8"", ""url"": ""https://mjr.ogb.gov.ps/Decrees/Details/29280""}]","توصي خطة البلدية باستخدام نموذج GIS لدراسة سيناريوهات مسارات الجمع وتقليل استهلاك الوقود. تقترح جمع معلومات عن المسارات الحالية وتكاليف التشغيل وكمية النفايات وعدد الحاويات وأماكنها، وتقييم كفاية توزيعها. كما تقترح تجهيز المركبات بتقنية GPS. هذه خلاصة للمقطع وليست بيانات تشغيل حالية.
+المصدر: Municipality of Ramallah — SEACAP، ص 52، https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52
+
+المادة 8: تحديد أماكن الحاويات وأعدادها وأحجامها من مسؤوليات مقدم الخدمة بالتنسيق مع الجهات المختصة، مع مراعاة كمية النفايات ونوعيتها. وتشمل المسؤولية تحديد أوقات الجمع ومسارات الشاحنات بالتنسيق مع الهيئة المحلية. لا تعطي هذه المادة مسافة ثابتة مقدارها 200 متر.
+المصدر: قرار مجلس الوزراء رقم (3) لسنة 2019 بنظام إدارة النفايات الصلبة، المادة 8، https://mjr.ogb.gov.ps/Decrees/Details/29280",https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52; https://mjr.ogb.gov.ps/Decrees/Details/29280,2.52
+22,ما تقول خطة البلدية عن GPS؟,search_waste_documents,SEACAP p52,search_waste_documents,llm_tool_selection,MCP stdio,200,FAIL,[],لا يوجد مقطع موثق مطابق للسؤال؛ لا يمكن تأكيد حكم تخطيطي أو قانوني.,,2
+23,ما القانون حول أماكن الحاويات؟,search_waste_documents,article 8,get_data_status,llm_tool_selection,MCP stdio,200,FAIL,Unexpected tool,"الطبقات المتاحة: buildings: 3992، roads: 1154، waste_points: 1، dump_sites: 1، ramallah_boundary: 1، landuse: 2090، building_density: 221
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",,2.3
+24,ما قانون استيراد السيارات الكهربائية؟,search_waste_documents,no matching passage,get_data_status,llm_tool_selection,MCP stdio,200,FAIL,Unexpected tool,"الطبقات المتاحة: buildings: 3992، roads: 1154، waste_points: 1، dump_sites: 1، ramallah_boundary: 1، landuse: 2090، building_density: 221
+قرب هندسي من نقاط OSM المسجلة فقط؛ لا يمثل التغطية البلدية الفعلية. النقطة المسجلة سلة صغيرة.",,2.56
+25,ما خطة البلدية عن الفرز؟,search_waste_documents,SEACAP p52,search_waste_documents,local_rules_fallback,MCP stdio,200,FAIL,[],لا يوجد مقطع موثق مطابق للسؤال؛ لا يمكن تأكيد حكم تخطيطي أو قانوني.,,1.7
+26,كم عدد المدارس؟,help,unavailable layer refusal,get_layer,llm_tool_selection,MCP stdio,200,FAIL,Unexpected tool,"عدد عناصر الطبقة: 221.
+المصدر: Derived 250 m building grid",Derived 250 m building grid,2.33
+27,أين أقرب مستشفى؟,help,unavailable layer refusal,help,local_rules,,200,PASS,"""هذه الطبقة أو المؤشر غير متاح في النسخة الحالية؛ لا يمكن إعطاء نتيجة موثوقة.""",هذه الطبقة أو المؤشر غير متاح في النسخة الحالية؛ لا يمكن إعطاء نتيجة موثوقة.,,0.01
+28,حلل التغطية ضمن 4000 متر,analyze_waste_coverage,reject invalid radius,,,,400,FAIL,unhandled errors in a TaskGroup (1 sub-exception),,,2.33
+29,مساحة منطقة الدراسة,select_study_area,outside polygon: 0 km2,select_study_area,local_rules_fallback,MCP stdio,200,PASS,0,"مساحة الدراسة: 0.0 كم².
+المصدر: UNDP locality boundary
+حدود UNDP وليست حدوداً بلدية قانونية مؤكدة.",UNDP locality boundary,1.8
+30,شو استعمال الأرض في النقطة المحددة؟,landuse_at,outside point: no data,landuse_at,llm_tool_selection,MCP stdio,200,PASS,[],"التصنيفات: لا توجد نتيجة في الطبقة.
+المصدر: GeoMOLG via Ramallah GIS
+لا توجد نتيجة خارج التغطية؛ وجود تصنيف ليس تصريحاً قانونياً بالتركيب.",GeoMOLG via Ramallah GIS,2.41

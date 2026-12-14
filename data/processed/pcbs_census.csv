@@ -1,0 +1,7 @@
+indicator,value,unit,year,locality_code,locality_name,data_type,source_title,source_url,publication_date,source_page
+private_households,8918,households,2017,301810,Ramallah,census,"PCBS PHC 2017: Main Indicators by Type of Locality, Table 8",https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49,2019-12,49
+housing_units,17136,housing units,2017,301810,Ramallah,census,"PCBS PHC 2017: Main Indicators by Type of Locality, Table 8",https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49,2019-12,49
+average_household_size,4.1,persons per household,2017,301810,Ramallah,census,"PCBS PHC 2017: Main Indicators by Type of Locality, Table 8",https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49,2019-12,49
+census_population,38998,persons,2017,301810,Ramallah,census,"PCBS PHC 2017: Main Indicators by Type of Locality, Table 8",https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49,2019-12,49
+census_buildings,4004,buildings,2017,301810,Ramallah,census,"PCBS PHC 2017: Main Indicators by Type of Locality, Table 8",https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49,2019-12,49
+establishments,4417,establishments,2017,301810,Ramallah,census,"PCBS PHC 2017: Main Indicators by Type of Locality, Table 8",https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49,2019-12,49

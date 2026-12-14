@@ -1,0 +1,5 @@
+{
+  "mode": "DEMO",
+  "warning": "All features in data/demo are synthetic examples. They are not actual Ramallah buildings, roads or waste containers.",
+  "replace_with_real_data": "Run the municipality and OSM download scripts. Real data in data/processed takes precedence."
+}

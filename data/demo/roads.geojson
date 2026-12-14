@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "highway": "residential",
+        "name": "Demo road A"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.199,
+            31.9
+          ],
+          [
+            35.202,
+            31.9005
+          ],
+          [
+            35.205,
+            31.902
+          ],
+          [
+            35.208,
+            31.904
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "highway": "residential",
+        "name": "Demo road B"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.202,
+            31.899
+          ],
+          [
+            35.204,
+            31.901
+          ],
+          [
+            35.207,
+            31.903
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "Geofabrik - OpenStreetMap",
+  "file": "data/raw/region.osm.pbf",
+  "bbox": [
+    35.14,
+    31.87,
+    35.22,
+    31.95
+  ],
+  "counts": {
+    "buildings": 12775,
+    "roads": 3289,
+    "waste_points": 7
+  },
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "warning": "OSM data may be incomplete. Relations not extracted."
+}

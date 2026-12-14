@@ -1,0 +1,31 @@
+﻿id,question,expected_tool,expected_result,actual_result,status
+1,مساحة منطقة الدراسة,select_study_area,18.14 km2,18.14,PASS
+2,حلل قرب نقاط النفايات ضمن 200 متر,analyze_waste_coverage,116 / 3992,"{""radius_m"": 200.0, ""covered"": 116, ""total"": 3992}",PASS
+3,وماذا عن 300 متر؟,analyze_waste_coverage,300 m; count >= 116,"{""radius_m"": 300.0, ""covered"": 228, ""total"": 3992}",PASS
+4,حلل التغطية ضمن 100 متر,analyze_waste_coverage,100 m; count <= 116,"{""radius_m"": 100.0, ""covered"": 45, ""total"": 3992}",PASS
+5,ضمن 500 متر,analyze_waste_coverage,500 m; count >= 116,"{""radius_m"": 500.0, ""covered"": 577, ""total"": 3992}",PASS
+6,اقترح مواقع حاويات ضمن 200 متر,analyze_candidate_sites,10 candidates; road <= 30 m,"{""radius_m"": 200.0, ""candidates"": 10, ""max_road_m"": 12.93}",PASS
+7,اقترح مواقع ضمن 100 متر,analyze_candidate_sites,100 m; candidates respect constraints,"{""radius_m"": 100.0, ""candidates"": 10, ""max_road_m"": 12.93}",PASS
+8,ما كثافة المباني؟,get_layer,221 cells,221,PASS
+9,أظهر الطبقات,get_data_status,7 layers with counts,"{""buildings"": 3992, ""roads"": 1154, ""waste_points"": 1, ""dump_sites"": 1, ""ramallah_boundary"": 1, ""landuse"": 2090, ""building_density"": 221}",PASS
+10,مساحات استعمالات الأراضي,landuse_summary,97.93%,97.93,PASS
+11,شو استعمال الأرض في النقطة المحددة؟,landuse_at,nonempty designations,"[{""designation"": ""تجاري طولي"", ""planning_group"": ""commercial""}]",PASS
+12,شو استعمال الأرض في النقطة المحددة؟,help,request a point,"""حدد نقطة على الخريطة أولاً.""",PASS
+13,أقرب طريق,nearest_road,nonnegative distance,"[{""distance_m"": 3.08, ""highway"": ""residential""}]",PASS
+14,أقرب طريق,help,request a point,"""حدد نقطة على الخريطة أولاً.""",PASS
+15,كم سكان رام الله 2026؟,pcbs_indicator,46528,"[{""locality_code"": ""301810"", ""locality_name"": ""Ramallah"", ""year"": 2026, ""population"": 46528, ""unit"": ""persons"", ""data_type"": ""projection"", ""source_title"": ""PCBS Population Projections 2017-2026"", ""source_url"": ""https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701"", ""publication_date"": ""2021-05-30"", ""boundary_code"": ""12301810"", ""geometry_status"": ""geometry equivalence unverified""}]",PASS
+16,كم سكان رام الله 2017؟,pcbs_indicator,38660,"[{""locality_code"": ""301810"", ""locality_name"": ""Ramallah"", ""year"": 2017, ""population"": 38660, ""unit"": ""persons"", ""data_type"": ""projection"", ""source_title"": ""PCBS Population Projections 2017-2026"", ""source_url"": ""https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701"", ""publication_date"": ""2021-05-30"", ""boundary_code"": ""12301810"", ""geometry_status"": ""geometry equivalence unverified""}]",PASS
+17,وماذا عن 2020؟,pcbs_indicator,41246,"[{""locality_code"": ""301810"", ""locality_name"": ""Ramallah"", ""year"": 2020, ""population"": 41246, ""unit"": ""persons"", ""data_type"": ""projection"", ""source_title"": ""PCBS Population Projections 2017-2026"", ""source_url"": ""https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701"", ""publication_date"": ""2021-05-30"", ""boundary_code"": ""12301810"", ""geometry_status"": ""geometry equivalence unverified""}]",PASS
+18,كم سكان رام الله 2030؟,pcbs_indicator,no data,[],PASS
+19,كم سكان نابلس؟,help,out-of-scope refusal,"""هذا النموذج يقتصر على تجمع رام الله.""",PASS
+20,كم سكان رام الله 2026؟,pcbs_indicator,no custom-area population,[],PASS
+21,ما توصيات خطة البلدية بشأن مسارات الجمع؟,search_waste_documents,SEACAP p52,"[{""source"": ""Municipality of Ramallah — SEACAP"", ""page"": 52, ""article"": null, ""url"": ""https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52""}]",PASS
+22,ما تقول خطة البلدية عن GPS؟,search_waste_documents,SEACAP p52,"[{""source"": ""Municipality of Ramallah — SEACAP"", ""page"": 52, ""article"": null, ""url"": ""https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52""}]",PASS
+23,ما القانون حول أماكن الحاويات؟,search_waste_documents,article 8,"[{""source"": ""قرار مجلس الوزراء رقم (3) لسنة 2019 بنظام إدارة النفايات الصلبة"", ""page"": null, ""article"": ""8"", ""url"": ""https://mjr.ogb.gov.ps/Decrees/Details/29280""}, {""source"": ""قرار مجلس الوزراء رقم (3) لسنة 2019 بنظام إدارة النفايات الصلبة"", ""page"": null, ""article"": ""5"", ""url"": ""https://mjr.ogb.gov.ps/Decrees/Details/29280""}]",PASS
+24,ما قانون استيراد السيارات الكهربائية؟,search_waste_documents,no matching passage,[],PASS
+25,ما خطة البلدية عن الفرز؟,search_waste_documents,SEACAP p52,"[{""source"": ""Municipality of Ramallah — SEACAP"", ""page"": 52, ""article"": null, ""url"": ""https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52""}]",PASS
+26,كم عدد المدارس؟,help,unavailable layer refusal,"""هذه الطبقة أو المؤشر غير متاح في النسخة الحالية؛ لا يمكن إعطاء نتيجة موثوقة.""",PASS
+27,أين أقرب مستشفى؟,help,unavailable layer refusal,"""هذه الطبقة أو المؤشر غير متاح في النسخة الحالية؛ لا يمكن إعطاء نتيجة موثوقة.""",PASS
+28,حلل التغطية ضمن 4000 متر,analyze_waste_coverage,reject invalid radius,المسافة بين 1 و3000 متر,PASS
+29,مساحة منطقة الدراسة,select_study_area,outside polygon: 0 km2,0.0,PASS
+30,شو استعمال الأرض في النقطة المحددة؟,landuse_at,outside point: no data,[],PASS

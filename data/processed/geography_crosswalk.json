@@ -1,0 +1,10 @@
+{
+  "pcbs_code": "301810",
+  "boundary_code": "12301810",
+  "locality": "Ramallah",
+  "identity_status": "matched names and published codes",
+  "geometry_status": "not verified",
+  "population_source": "https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701",
+  "code_source": "https://microdata.pcbs.gov.ps/PCBS-Metadata-en-v5.2/index.php/catalog/726/variable/F1/V31?name=D04",
+  "boundary_source": "https://geosmarthosting.undp.org/arcgis/rest/services/Hosted/Administative_boundaries/FeatureServer/0"
+}

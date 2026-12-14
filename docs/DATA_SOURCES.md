@@ -1,0 +1,14 @@
+# Sources and limitations
+- OSM/Geofabrik: https://download.geofabrik.de/asia/israel-and-palestine.html ; https://www.openstreetmap.org/copyright . Download/extraction recorded 2026-12-11 in supplied files; PBF excluded and exact snapshot timestamp unverified. Nodes/ways, not relations. © OpenStreetMap contributors, ODbL. Envelope west,south,east,north = 35.140,31.870,35.220,31.950.
+- UNDP locality: https://geosmarthosting.undp.org/arcgis/rest/services/Hosted/Administative_boundaries/FeatureServer/0 ; Ramallah loccode 12301810. Legal municipal boundary unverified; download 2026-12-10.
+- GeoMOLG: https://service.ramallah-gis.ps/arcgis/rest/services/GEOMOLG/LANDUSE/MapServer/0 ; download 2026-12-12, 2136 features, clipped 2090. Polygon components used for area. Version, reuse terms and detailed plan definitions unverified. Numeric MAJER_ZONES meanings not assumed. Screening uses conservative text categories; mixed/unknown excluded. Different categories may overlap.
+- Dump site: https://service.ramallah-gis.ps/arcgis/rest/services/Basemap/DumpSite/MapServer/0 ; unclipped reference, not used for screening. Municipal building export failed; actual building data OSM.
+- PCBS projections: https://microdata.pcbs.gov.ps/statisticsIndicatorsTables.aspx?lang=en&table_id=701 ; publication 30 May 2021, 2017–2026 projections. Code 301810. Code 12301810 also appears for Ramallah in agricultural census 2021: https://microdata.pcbs.gov.ps/PCBS-Metadata-en-v5.2/index.php/catalog/726/variable/F1/V31?name=D04 . Identity match only, no verified polygon equivalence. No population density based on mismatched geography.
+- Ramallah SEACAP: https://www.ramallah.ps/public/files/archive/server/2024/climate_change_plan2024.pdf#page=52 ; printed page 52, route design and sorting. Verified against indexed PDF text; screenshot retrieval failed. Historical assumptions not live figures.
+- Cabinet Regulation 3/2019: https://mjr.ogb.gov.ps/Decrees/Details/29280 ; official HTML articles 5,8,12, summarized, not legal advice.
+- `data/processed/layer_catalogue.json` records layer fields, coverage and source. `geography_crosswalk.json` documents identity match.
+
+- PCBS census: https://www.pcbs.gov.ps/Downloads/book2498.pdf#page=49 ; Table 8, printed p.49, December 2019, locality 301810. Six 2017 indicators in `data/processed/pcbs_census.csv`. Census and projections must not be conflated.
+- Cabinet Regulation 3/2019 Article 9: official gazette p.122, same official URL.
+- Resilient Ramallah 2050, action 1g, printed p.56: https://www.ramallah.ps/public/files/archive/file/ir/Ramallah%20Resilience%20Strategy%202050.pdf#page=29 . Text-based verification; page image unavailable.
+- Restrict distribution of GeoMOLG and municipal inputs to authorized reviewers; verify reuse permission before publication. A private repository does not itself grant reuse permission.

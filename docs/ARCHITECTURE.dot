@@ -1,0 +1,8 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.13",nodesep="0.19",ranksep="0.29",fontname="DejaVu Sans"];
+node [shape=box,style="rounded,filled",color="#286254",fillcolor="#E7F2ED",fontname="DejaVu Sans",fontsize=10,margin="0.13,0.09"]; edge [color="#52766C",arrowsize=.6,fontname="DejaVu Sans",fontsize=8];
+u [label="Arabic user | question or map selection",fillcolor="#CDE9DD"]; ui [label="React + Leaflet | chat, map and results"]; api [label="FastAPI | validation and result formatting"]; llm [label="Groq LLM\nStructured tool selection"]; rules [label="Local rules\nExtensions, guardrails, fallback"]; mcp [label="Read-only MCP server | 13 tools | stdio",fillcolor="#CDE9DD"];
+gis [label="GIS + site screening\nPostGIS | EPSG:28191"]; stats [label="PCBS projections\nand census"]; rag [label="RAG\n7 cited summaries"]; routing [label="Directed network\nDijkstra + greedy ordering"]; integration [label="Integrated waste plan\nGIS + PCBS + RAG",fillcolor="#CDE9DD"];
+db [label="PostGIS tables and views\nSpatial layers + PCBS + crosswalk"]; idx [label="Curated JSON index\nSEACAP, regulation, strategy"]; roads [label="Clipped OSM road snapshot"]; src [label="OSM / GeoMOLG / UNDP / PCBS\nExtract, clip, import",fillcolor="#F4F6F5"];
+u -> ui [dir=both]; ui -> api [dir=both]; api -> llm [dir=both]; api -> rules [dir=both]; api -> mcp [dir=both]; mcp -> gis; mcp -> stats; mcp -> rag; mcp -> routing; mcp -> integration; integration -> gis [style=dashed]; integration -> stats [style=dashed]; integration -> rag [style=dashed]; gis -> db [dir=both]; stats -> db; rag -> idx; routing -> roads; routing -> gis [style=dashed]; src -> db; src -> roads; {rank=same;llm;api;rules} {rank=same;gis;stats;rag;routing} {rank=same;db;idx;roads}
+}

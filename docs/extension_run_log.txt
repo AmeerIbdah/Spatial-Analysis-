@@ -1,0 +1,119 @@
+powershell -ExecutionPolicy Bypass -File "[local update script]"
+Extension files installed. Backup: [local desktop]/Smart_Waste_Extension_Backup_20261214_160028_600
+Existing .env and database volume have not been changed. Startup adds only the new census table if absent.
+[+] Building 2.3s (28/28) FINISHED                                                                                                                                                  
+ => [internal] load local bake definitions                                                                                                                                     0.0s
+ => => reading from stdin 1.19kB                                                                                                                                               0.0s
+ => [backend internal] load build definition from Dockerfile                                                                                                                   0.0s 
+ => => transferring dockerfile: 584B                                                                                                                                           0.0s 
+ => [frontend internal] load build definition from Dockerfile                                                                                                                  0.0s
+ => => transferring dockerfile: 151B                                                                                                                                           0.0s
+ => [frontend internal] load metadata for docker.io/library/node:20-alpine                                                                                                     1.5s 
+ => [backend internal] load metadata for docker.io/library/python:3.11-slim                                                                                                    1.1s 
+ => [auth] library/python:pull token for registry-1.docker.io                                                                                                                  0.0s 
+ => [auth] library/node:pull token for registry-1.docker.io                                                                                                                    0.0s 
+ => [backend internal] load .dockerignore                                                                                                                                      0.0s 
+ => => transferring context: 2B                                                                                                                                                0.0s 
+ => [backend 1/8] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34                                              0.0s 
+ => => resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34                                                      0.0s 
+ => [backend internal] load build context                                                                                                                                      0.0s 
+ => => transferring context: 48.03kB                                                                                                                                           0.0s 
+ => CACHED [backend 2/8] WORKDIR /app                                                                                                                                          0.0s 
+ => CACHED [backend 3/8] RUN apt-get update && apt-get install -y --no-install-recommends gcc g++ libgeos-dev libproj-dev proj-data proj-bin && rm -rf /var/lib/apt/lists/*    0.0s 
+ => CACHED [backend 4/8] COPY requirements.txt .                                                                                                                               0.0s 
+ => CACHED [backend 5/8] RUN pip install --no-cache-dir -r requirements.txt                                                                                                    0.0s 
+ => [backend 6/8] COPY app ./app                                                                                                                                               0.1s 
+ => [backend 7/8] COPY sql ./sql                                                                                                                                               0.0s 
+ => [backend 8/8] COPY knowledge ./knowledge                                                                                                                                   0.0s 
+ => [backend] exporting to image                                                                                                                                               0.2s 
+ => => exporting layers                                                                                                                                                        0.1s 
+ => => exporting manifest sha256:b2d49688b43dd188adec3b4bc8055890b218ddd4da9756ece46e506dfc59f783                                                                              0.0s 
+ => => exporting config sha256:aeb1d92c0f5bf2d4915b25ca94b35be89f0c31e61306fc3290e2186081913d09                                                                                0.0s 
+ => => exporting attestation manifest sha256:36b8f5811d281f45fb16c92f9a87f8fe7d5b7ec8e642379ae44aaaadaadd7028                                                                  0.0s 
+ => => exporting manifest list sha256:100ae0916fcebc9edec7bda3d57e6056189ce1f0c163b9b6ce3f48ea1250e808                                                                         0.0s 
+ => => naming to docker.io/library/smart_waste_management_ramallah-backend:latest                                                                                              0.0s 
+ => => unpacking to docker.io/library/smart_waste_management_ramallah-backend:latest                                                                                           0.1s 
+ => [frontend internal] load .dockerignore                                                                                                                                     0.0s 
+ => => transferring context: 2B                                                                                                                                                0.0s 
+ => [frontend internal] load build context                                                                                                                                     0.0s 
+ => => transferring context: 15.38kB                                                                                                                                           0.0s 
+ => [frontend 1/5] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293                                               0.0s 
+ => => resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293                                                        0.0s 
+ => CACHED [frontend 2/5] WORKDIR /app                                                                                                                                         0.0s 
+ => CACHED [frontend 3/5] COPY package.json .                                                                                                                                  0.0s 
+ => CACHED [frontend 4/5] RUN npm install                                                                                                                                      0.0s 
+ => [frontend 5/5] COPY . .                                                                                                                                                    0.0s 
+ => [frontend] exporting to image                                                                                                                                              0.2s 
+ => => exporting layers                                                                                                                                                        0.1s 
+ => => exporting manifest sha256:736271e522bafdbf7a4fd6fe6750622c555a050b4a34a71177e4ed9d63f67cca                                                                              0.0s 
+ => => exporting config sha256:952db05a3a36db2b7451af358a390080a3e913cfeab81d77c7928f055083e11a                                                                                0.0s 
+ => => exporting attestation manifest sha256:24c324864c0534158b3abc107e3d90486a7e69f0e6214cc844b91e13d174418d                                                                  0.0s 
+ => => exporting manifest list sha256:ed8a865b9e61508bd7884789031a10b7ad3975ba83a9eb7d18c086a8e9fd1644                                                                         0.0s 
+ => => naming to docker.io/library/smart_waste_management_ramallah-frontend:latest                                                                                             0.0s 
+ => => unpacking to docker.io/library/smart_waste_management_ramallah-frontend:latest                                                                                          0.0s 
+ => [backend] resolving provenance for metadata file                                                                                                                           0.0s 
+ => [frontend] resolving provenance for metadata file                                                                                                                          0.0s 
+[+] up 5/5
+ ✔ Image smart_waste_management_ramallah-backend  Built                                                                                                                         2.4s
+ ✔ Image smart_waste_management_ramallah-frontend Built                                                                                                                         2.5s
+ ✔ Container ramallah-waste-postgis               Healthy                                                                                                                       3.0s
+ ✔ Container ramallah-waste-api                   Started                                                                                                                       3.3s
+ ✔ Container ramallah-waste-web                   Started                                                                                                                       1.1s
+test_directed_graph (__main__.Extensions.test_directed_graph) ... ok
+test_integrated (__main__.Extensions.test_integrated) ... ok
+test_intents (__main__.Extensions.test_intents) ... ok
+test_legal_passage (__main__.Extensions.test_legal_passage) ... ok
+test_pcbs_snapshot (__main__.Extensions.test_pcbs_snapshot) ... ok
+test_real_road_graph (__main__.Extensions.test_real_road_graph) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.421s
+
+OK
+PASS census API + MCP
+PASS integrated GIS + PCBS + RAG API + MCP
+PASS route API + MCP: 10 /10 stops, 3806.33 m; excluded: []
+Processing request of type CallToolRequest
+PASS isolated database connection failure: HTTP 503, no fabricated result
+Processing request of type ListToolsRequest
+LLM request failed: APIConnectionError HTTP None code None
+Processing request of type CallToolRequest
+PASS isolated LLM failure: fallback returns verified GIS result
+01/30 PASS | select_study_area | llm_tool_selection | HTTP 200
+02/30 PASS | analyze_waste_coverage | llm_tool_selection | HTTP 200
+03/30 PASS | analyze_waste_coverage | llm_tool_selection | HTTP 200
+04/30 PASS | analyze_waste_coverage | llm_tool_selection | HTTP 200
+05/30 PASS | analyze_waste_coverage | llm_tool_selection | HTTP 200
+06/30 PASS | analyze_candidate_sites | llm_tool_selection | HTTP 200
+07/30 PASS | analyze_candidate_sites | llm_tool_selection | HTTP 200
+08/30 PASS | get_layer | llm_tool_selection | HTTP 200
+09/30 PASS | get_data_status | llm_tool_selection | HTTP 200
+10/30 PASS | landuse_summary | llm_tool_selection | HTTP 200
+11/30 PASS | landuse_at | llm_tool_selection | HTTP 200
+12/30 PASS | help | local_rules | HTTP 200
+13/30 PASS | nearest_road | llm_tool_selection | HTTP 200
+14/30 PASS | help | local_rules | HTTP 200
+15/30 PASS | pcbs_indicator | llm_tool_selection | HTTP 200
+16/30 PASS | pcbs_indicator | llm_tool_selection | HTTP 200
+17/30 PASS | pcbs_indicator | llm_tool_selection | HTTP 200
+18/30 PASS | pcbs_indicator | llm_tool_selection | HTTP 200
+19/30 PASS | help | local_rules | HTTP 200
+20/30 PASS | pcbs_indicator | llm_tool_selection | HTTP 200
+21/30 PASS | search_waste_documents | local_rules | HTTP 200
+22/30 PASS | search_waste_documents | local_rules | HTTP 200
+23/30 PASS | search_waste_documents | local_rules | HTTP 200
+24/30 PASS | search_waste_documents | local_rules | HTTP 200
+25/30 PASS | search_waste_documents | local_rules | HTTP 200
+26/30 PASS | help | local_rules | HTTP 200
+27/30 PASS | help | local_rules | HTTP 200
+28/30 PASS | - | - | HTTP 400
+29/30 PASS | select_study_area | llm_tool_selection | HTTP 200
+30/30 PASS | landuse_at | llm_tool_selection | HTTP 200
+
+PASS: 30/30 | FAIL: 0/30
+Correct tool: 29/29 (excludes invalid-radius HTTP test)
+LLM selections: 19/30 | Fallback: 0/30
+Results: [local desktop]/Smart_Waste_Ramallah\docs\final_test_results.csv
+PASS checks API results and routing; only earlier QGIS comparisons independently validate spatial numbers.
+Review PASS/FAIL summary above. Open http://localhost:5173 and test the new suggestions.
+PS [local desktop]/Smart_Waste_Ramallah> 

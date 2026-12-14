@@ -1,0 +1,180 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "building_id": "D-B1",
+        "label": "Demo building 1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.2,
+              31.9
+            ],
+            [
+              35.20015,
+              31.9
+            ],
+            [
+              35.20015,
+              31.90012
+            ],
+            [
+              35.2,
+              31.90012
+            ],
+            [
+              35.2,
+              31.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "building_id": "D-B2",
+        "label": "Demo building 2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.2012,
+              31.9003
+            ],
+            [
+              35.20135,
+              31.9003
+            ],
+            [
+              35.20135,
+              31.90042
+            ],
+            [
+              35.2012,
+              31.90042
+            ],
+            [
+              35.2012,
+              31.9003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "building_id": "D-B3",
+        "label": "Demo building 3"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.203,
+              31.901
+            ],
+            [
+              35.20315,
+              31.901
+            ],
+            [
+              35.20315,
+              31.90112
+            ],
+            [
+              35.203,
+              31.90112
+            ],
+            [
+              35.203,
+              31.901
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "building_id": "D-B4",
+        "label": "Demo building 4"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.205,
+              31.902
+            ],
+            [
+              35.20515,
+              31.902
+            ],
+            [
+              35.20515,
+              31.90212
+            ],
+            [
+              35.205,
+              31.90212
+            ],
+            [
+              35.205,
+              31.902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "demo": true,
+        "building_id": "D-B5",
+        "label": "Demo building 5"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.207,
+              31.904
+            ],
+            [
+              35.20715,
+              31.904
+            ],
+            [
+              35.20715,
+              31.90412
+            ],
+            [
+              35.207,
+              31.90412
+            ],
+            [
+              35.207,
+              31.904
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

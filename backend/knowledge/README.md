@@ -1,0 +1,1 @@
+Curated five-passage summary index with municipality, plan, source URL, and page/article metadata. The retrieval uses normalized terms and TF-IDF character similarity. `scripts/build_rag_index.py` validates metadata; it does not ingest or scrape documents automatically. Add verified passages manually with citations.

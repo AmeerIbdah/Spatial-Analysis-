@@ -1,0 +1,23 @@
+# Local secrets and generated files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+data/raw/*
+!data/raw/.gitkeep
+*.osm.pbf
+# Keep processed input snapshots and curated RAG index under version control.
+
+# Local UI backup directories
+docs/ui_backup_*/
