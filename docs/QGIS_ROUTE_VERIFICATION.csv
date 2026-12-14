@@ -1,0 +1,35 @@
+﻿check,QGIS_observed,expected_or_API_reference,status
+All 10 distinct stops visited,10,10,PASS
+Sequential stop numbering,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",1..10,PASS
+First stop is first eligible candidate,C01,C01,PASS
+All stops snap within 60 m,37.002,<=60 m,PASS
+Snap distances agree,0.0045,<=0.10 m difference,PASS
+Shortest leg to C03,0.0,0.0 m (+/-0.10),PASS
+Nearest reachable stop C03,0.0,minimum remaining QGIS cost (+/-0.10 m),PASS
+Zero-length leg C03,0.0,same snapped vertex,PASS
+Shortest leg to C04,420.994,420.99 m (+/-0.10),PASS
+Nearest reachable stop C04,420.994,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C04,420.994,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C05,194.647,194.65 m (+/-0.10),PASS
+Nearest reachable stop C05,194.647,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C05,194.647,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C09,283.487,283.49 m (+/-0.10),PASS
+Nearest reachable stop C09,283.487,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C09,283.487,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C10,594.116,594.12 m (+/-0.10),PASS
+Nearest reachable stop C10,594.116,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C10,594.116,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C02,908.726,908.73 m (+/-0.10),PASS
+Nearest reachable stop C02,908.726,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C02,908.726,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C07,170.501,170.5 m (+/-0.10),PASS
+Nearest reachable stop C07,170.501,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C07,170.501,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C06,229.146,229.15 m (+/-0.10),PASS
+Nearest reachable stop C06,229.146,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C06,229.146,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Shortest leg to C08,1004.717,1004.72 m (+/-0.10),PASS
+Nearest reachable stop C08,1004.717,minimum remaining QGIS cost (+/-0.10 m),PASS
+Directed road geometry C08,1004.717,eligible edges and endpoints; leg length +/-0.10 m,PASS
+Total independent QGIS network distance,3806.334,3806.33 m (+/-0.50),PASS
+Total projected route geometry length,3806.334,3806.33 m (+/-0.50),PASS
