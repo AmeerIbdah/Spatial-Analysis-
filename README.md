@@ -230,9 +230,9 @@ Back up the existing `docs/final_test_results.csv` before rerunning because the 
 
 | Document | Description |
 | --- | --- |
-| [Final report (PDF)](docs/FINAL_REPORT.pdf) | Project design, methodology and results |
+| [Final report (PDF)](docs/Report/FINAL_REPORT.pdf) | Project design, methodology and results |
 | [Arabic user guide](README_AR.md) | Arabic setup and usage instructions |
-| [Architecture diagram](docs/ARCHITECTURE.png) | Component relationships |
+| [Architecture diagram](docs/ARCHITECTURE/ARCHITECTURE.png) | Component relationships |
 | [Data sources and limitations](docs/DATA_SOURCES.md) | Dataset provenance, coverage and reuse restrictions |
 | [Acceptance test results](docs/final_test_results.csv) | Recorded questions, tools, responses and test status |
 | [QGIS verification](docs/QGIS_VERIFICATION.csv) | Independent spatial comparisons |
